@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+wandb/
+.idea/
+.DS_Store
+.ipynb_checkpoints/
+/resources/
+**/raylib*/
+**/experiments/
+**/wandb/
+*.pt
